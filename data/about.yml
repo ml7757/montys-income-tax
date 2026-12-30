@@ -22,6 +22,7 @@ about:
       list:
         - pt: Abbotsford
         - pt: Mission
+        - pt: Maple Ridge
         - pt: Sardis
         - pt: Harrison
         - pt: Hope
@@ -37,7 +38,7 @@ about:
         - pt: Rental income
 - heading: Education/Experience
   info:
-    - intro: "Our 48 years of collective experience and qualifications include:"
+    - intro: "Our 50 years of collective experience and qualifications include:"
       list:
         - pt: H&R Block
         - pt: Tax Service Specialist
